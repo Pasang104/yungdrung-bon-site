@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Yungdrung Bön Buddhism</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <h1>Yungdrung Bön Buddhism</h1>
+    <p>Exploring the Ancient Indigenous Spiritual Tradition of Tibet</p>
+  </header>
+
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#articles">Articles</a>
+  </nav>
+
+  <main>
+    <section id="home">
+      <h2>Welcome</h2>
+      <p>Welcome to this site dedicated to Yungdrung Bön, the ancient spiritual tradition of Tibet. Here you'll find insights, history, and teachings from one of the oldest unbroken lineages in the world.</p>
+    </section>
+
+    <section id="about">
+      <h2>About Yungdrung Bön</h2>
+      <p>Yungdrung Bön, often referred to simply as Bön, is the indigenous pre-Buddhist religion of Tibet. It shares many philosophical concepts with Tibetan Buddhism but is rooted in much older shamanic and spiritual practices.</p>
+      <p>The symbol <strong>Yungdrung</strong> (a left-turning swastika) represents eternal life and the unchanging truth. Founded by the enlightened being <strong>Tönpa Shenrab Miwoche</strong>, Yungdrung Bön emphasizes compassion, wisdom, and the path to enlightenment through spiritual practice and understanding.</p>
+    </section>
+
+    <section id="articles">
+      <h2>Articles & Writings</h2>
+      <p>Here you can write or post articles, reflections, or translations related to Yungdrung Bön teachings, rituals, and culture.</p>
+      <ul>
+        <li><a href="#">The Nine Ways of Bön</a></li>
+        <li><a href="#">Tönpa Shenrab: The Awakened Teacher</a></li>
+        <li><a href="#">Sacred Texts and Practices</a></li>
+        <!-- Add your articles or blog links here -->
+      </ul>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Yungdrung Bon Site. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
